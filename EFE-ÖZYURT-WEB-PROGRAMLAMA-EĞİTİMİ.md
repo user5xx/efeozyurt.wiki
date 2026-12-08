@@ -1,0 +1,1 @@
+**EĞİTİM HAKKINDA BİLGİ ALMAK İÇİN efeozyurt58@gmail.com**
